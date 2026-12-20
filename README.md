@@ -1,4 +1,4 @@
-I make matrices go brr and hope the future doesn't go foom.
+I'm just having a good time man, making them matrices go brr and hoping the future doesn't go foom
 
 ---
 
